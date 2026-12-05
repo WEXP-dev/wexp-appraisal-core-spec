@@ -30,6 +30,10 @@ different file next to one of them does not extend the grant automatically.
 - `tests/workflow_reader.py`
 - `tools/refresh_toolchain_lock.py`
 - `.github/workflows/ietf-submit-core-02.yml`
+- `.github/workflows/draft-ci.yml`
+- `.github/workflows/ietf-publication-prepare.yml`
+- `.github/workflows/ietf-publication-submit.yml`
+- `.github/workflows/verify-publication.yml`
 - `publication/submission/core-02.json`
 
 The grant also covers the repository-owned configuration in
@@ -60,22 +64,21 @@ This map does not grant a new general license over other repository prose or
 assets. Material outside the explicit tooling scope retains its existing terms;
 where no grant is stated, ask before reusing it in a way that needs permission.
 
-## Tooling scope review (2026-12-05)
+## Toolchain documentation
 
-The four older/current workflow paths and the toolchain README exist in the reviewed tree but are not enumerated in the explicit tooling list.
+The original prose in `tools/README.md` is made available under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by Mikhail
+Anatolievich Sergeev, to the extent he holds or may license the relevant rights.
+Code examples and incorporated third-party material retain their applicable
+terms. The manuscript, other repository prose, and project names and marks
+are not included in this grant. Attribution should identify the author,
+repository, and relevant version or commit.
 
-- `.github/workflows/draft-ci.yml`
-- `.github/workflows/ietf-publication-prepare.yml`
-- `.github/workflows/ietf-publication-submit.yml`
-- `.github/workflows/verify-publication.yml`
-- `tools/README.md`
-
-This observation does not determine that these files lack applicable terms, and
-it does not extend the existing BSD-3-Clause grant to them. Preserve any
-existing source notices and terms. Review provenance and the applicable
-permission for each path before adding it to the explicit grant list. The
-review does not alter the licence of the specification, historical records,
-or third-party material.
+The four additional workflow entries above are the original tooling
+contributions approved for the existing BSD-3-Clause scope on 2026-12-05,
+to the extent the grantor holds or may license the relevant rights. Existing
+source notices, dependency terms and historical permissions remain unaffected.
+This changes no workflow behavior or submission authorization.
 
 ## Dependencies and future contributions
 
