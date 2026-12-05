@@ -60,6 +60,23 @@ This map does not grant a new general license over other repository prose or
 assets. Material outside the explicit tooling scope retains its existing terms;
 where no grant is stated, ask before reusing it in a way that needs permission.
 
+## Tooling scope review (2026-12-05)
+
+The four older/current workflow paths and the toolchain README exist in the reviewed tree but are not enumerated in the explicit tooling list.
+
+- `.github/workflows/draft-ci.yml`
+- `.github/workflows/ietf-publication-prepare.yml`
+- `.github/workflows/ietf-publication-submit.yml`
+- `.github/workflows/verify-publication.yml`
+- `tools/README.md`
+
+This observation does not determine that these files lack applicable terms, and
+it does not extend the existing BSD-3-Clause grant to them. Preserve any
+existing source notices and terms. Review provenance and the applicable
+permission for each path before adding it to the explicit grant list. The
+review does not alter the licence of the specification, historical records,
+or third-party material.
+
 ## Dependencies and future contributions
 
 Downloaded Python/Node packages, xml2rfc, GitHub Actions, and other third-party
